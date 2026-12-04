@@ -8,7 +8,7 @@ Status marks are prose only: 🟠 ACTIVE · 🔴 PLANNED · 🟢 PROVEN · ⚪ D
 
 ## TRACK
 
-- <!-- Current stretch: intended outcome, why it matters, and material constraint. At most three bullets. -->
+- **Standing models (Abdelrahman 2026-12-04):** workers and reviewers both run `anthropic/claude-opus-5-5` on OMP at `medium` (`--engine omp --provider anthropic --model claude-opus-5-5 --thinking medium`). Pass all four flags explicitly on every spawn, review, and GitHub job; no silent model substitution.
 
 ## NOW
 
