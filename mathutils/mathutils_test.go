@@ -21,6 +21,12 @@ func (suite *MathUtilsTestSuite) TestMultiply() {
 	suite.Equal(6, result, "Expected 6, got %d", result)
 }
 
+func (suite *MathUtilsTestSuite) TestAverage() {
+	suite.Equal(2.0, Average([]int{1, 2, 3}))
+	suite.Equal(10.0, Average([]int{10}))
+	suite.Equal(0.0, Average(nil))
+}
+
 func (suite *MathUtilsTestSuite) Test_AddFlaky() {
 	if rand.Float32() < 0.7 {
 		suite.T().Fatal("Flaky test failed!")
